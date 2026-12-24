@@ -27,9 +27,3 @@ apresentando os resultados por meio de gráficos interativos.
 - Pillow
 - Plotly
 - Gdown
-
-## Contexto acadêmico
-
-Projeto desenvolvido para fins educacionais durante o curso
-de TensorFlow e Keras da Alura, acompanhando as aulas e
-realizando adaptações na apresentação da aplicação.
