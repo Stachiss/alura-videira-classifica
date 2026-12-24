@@ -33,9 +33,3 @@ apresentando os resultados por meio de gráficos interativos.
 Projeto desenvolvido para fins educacionais durante o curso
 de TensorFlow e Keras da Alura, acompanhando as aulas e
 realizando adaptações na apresentação da aplicação.
-
-## Observações
-
-A aplicação depende de um modelo hospedado externamente
-no Google Drive. Seu funcionamento atual ainda não foi
-revalidado.
